@@ -8,7 +8,7 @@ Any certificate valid for "Authenticode Code Signing" will work, but if you get 
 
 If you don't have a certificate, read my blog post about how to get one: [Free code signing certificate for Open-Source Software](http://blog.aluxian.com/free-code-signing-certificate-for-open-source-software/).
 
-### Sign the installer
+#### Sign the installer
 
 The `pack:win32:installer` task uses [Squirrel.Windows](https://github.com/Squirrel/Squirrel.Windows) to create the installer. Squirrel will also sign the app and the installer itself. You just need these env vars:
 
@@ -17,7 +17,7 @@ SET SIGN_WIN_CERTIFICATE_FILE=C:\SuperKit\cert.pfx
 SET SIGN_WIN_CERTIFICATE_PASSWORD=DaenerysTargaryen
 ```
 
-### Sign the portable app
+#### Sign the portable app
 
 The `pack:win32:portable` task just creates a zip with all the files in `./build/win32`. But before that, it uses `SignTool.exe` to sign the app executable. Again, make sure you have the env vars listed above set.
 
@@ -25,7 +25,7 @@ The `pack:win32:portable` task just creates a zip with all the files in `./build
 
 On OS X, [GateKeeper](https://support.apple.com/en-us/HT202491) will stop users from opening your app if it's not signed with a certificate signed by Apple.
 
-> Note: Electron can't cannot yet be uploaded to the Mac App Store. Progress is being tracked [here](https://github.com/Aluxian/electron-superkit/wiki).
+> Note: Electron apps can't yet be uploaded to the Mac App Store. Progress is being tracked [here](https://github.com/Aluxian/electron-superkit/wiki).
 
 If you cannot afford a certificate from Apple (you have to be a Mac Developer, $100/year), I recommend you generate a self-signed one.
 
