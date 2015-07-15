@@ -4,7 +4,7 @@ If you fork it, you'll already have a remote called `upstream` that points to th
 
 ```bash
 git remote add upstream git@github.com:Aluxian/electron-superkit.git
-git merge upstream/master --no-commit
+git merge upstream/master --no-commit --no-ff
 ```
 
 More info from GitHub: [Syncing a fork](https://help.github.com/articles/syncing-a-fork/).
