@@ -23,7 +23,7 @@ For Windows releases, you need a Windows machine. The packaging tasks only work 
 
 To sign the app, make sure you have `SignTool.exe` in your PATH.
 
-You can [use AppVeyor CI to build for Windows](https://github.com/Aluxian/electron-superkit/wiki/AppVeyor-for-Windows-Builds).
+You can use [AppVeyor CI to build for Windows](https://github.com/Aluxian/electron-superkit/wiki/AppVeyor-for-Windows-Builds).
 
 ## Install dependencies
 
