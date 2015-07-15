@@ -1,1 +1,1 @@
-Welcome to the electron-superkit wiki!
+Welcome to the Electron Superkit wiki!
