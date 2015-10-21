@@ -3,7 +3,7 @@ Hey! Let's start creating some awesome, cross-platform apps!
 1. Setup
 
     1. [Get the Code](https://github.com/Aluxian/electron-superkit/wiki/Get-the-Code)
-    2. [Install Dependencies](https://github.com/Aluxian/electron-superkit/wiki/Dependencies)
+    2. [Install Dependencies](https://github.com/Aluxian/electron-superkit/wiki/Install-Dependencies)
     3. [Make it yours](https://github.com/Aluxian/electron-superkit/wiki/Make-it-yours)
 
 2. Building
